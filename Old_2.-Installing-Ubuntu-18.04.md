@@ -1,4 +1,6 @@
 # 2. Installing an Ubuntu 18.04 Distribution
+_Originally Published: Sep 1, 2020_
+
 _Author: Brandon Rice_
 
 Before we jump into the nitty-gritty, please acknowledge the following prerequisites for following along with these tutorials and/or joining the SDRC software team:

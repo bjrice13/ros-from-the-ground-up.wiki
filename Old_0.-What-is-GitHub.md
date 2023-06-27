@@ -1,4 +1,6 @@
 # 0. What is GitHub and How We Use It
+_Originally Published: Aug 21, 2020_
+
 _Author: Brandon Rice_
 
 If you scroll down to the very bottom of this page and click on the link, [About](https://github.com/about), GitHub explains that it holds a community of 50 million members as of August 2019. So why are all these people using GitHub?
@@ -9,7 +11,7 @@ For users not using a version control platform, if anything happens to the compu
 
 These Git repositories can be viewed from a command line or terminal (text based), but GitHub allows all the information (files, folder structure, etc.) to be graphically viewed!
 
-More information on how to use Git and GitHub to back up your code can be found in the video tutorials on the page: [3. ROS (C++) With Git From The Ground Up Tutorial Series](https://github.com/bjrice13/ros-from-the-ground-up/wiki/old/3.-ROS-With-Git-From-The-Ground-Up-Tutorial-Series)
+More information on how to use Git and GitHub to back up your code can be found in the video tutorials on the page: [3. ROS (C++) With Git From The Ground Up Tutorial Series](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old_3.-ROS-With-Git-From-The-Ground-Up-Tutorial-Series)
 
 ## SDRC uses GitHub for more than viewing Git repositories!
 

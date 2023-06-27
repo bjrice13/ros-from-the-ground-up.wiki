@@ -8,7 +8,7 @@ The full, original tutorial (for Ubuntu 16) can be found [here](https://emanual.
 
 The original, original tutorial (for Ubuntu 14) can be found [here](https://learn.turtlebot.com).
 
-Videos for each part of the workshop can be found [here](https://github.com/bjrice13/ros-from-the-ground-up/wiki/old/4.-Learning-ROS-through-Simulation#part-1) and [here](https://github.com/bjrice13/ros-from-the-ground-up/wiki/old/4.-Learning-ROS-through-Simulation#part-2).
+Videos for each part of the workshop can be found [here](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old_4.-Learning-ROS-through-Simulation#part-1) and [here](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old_4.-Learning-ROS-through-Simulation#part-2).
 
 ## Preface: Robots are expensive, and it's difficult to test code when the bot is in the lab and you're at home...
 
@@ -284,27 +284,27 @@ roslaunch turtlebot3_navigation turtlebot3_navigation.launch map_file:=$HOME/map
 
 Next, in rviz, we will select `2D Pose Estimate`:
 
-[[/images/2dPoseEstimate.PNG|2D Pose Estimate|width = 720px]]
+[[/images/Old_2dPoseEstimate.PNG|2D Pose Estimate|width = 720px]]
 
 Click and drag an arrow that estimates where the robot is currently positioned relative to the map that we created:
 
-[[/images/2dPoseEstimateArrow.PNG|2D Pose Estimate Arrow|width = 720px]]
+[[/images/Old_2dPoseEstimateArrow.PNG|2D Pose Estimate Arrow|width = 720px]]
 
 If done correctly, this should localize the robot and the map and the current sensor feed (the green dots from the LiDAR point cloud) should align:
 
-[[/images/PoseCorrected.PNG|2D Pose Corrected|width = 720px]]
+[[/images/Old_PoseCorrected.PNG|2D Pose Corrected|width = 720px]]
 
 Next, select `2D Nav Goal`:
 
-[[/images/2dNavGoal.PNG|2D Nav Goal|width = 720px]]
+[[/images/Old_2dNavGoal.PNG|2D Nav Goal|width = 720px]]
 
 Click and drag an arrow that represents the position and heading of where you want the robot to drive to. In order for a path to be calculated, this arrow must be inside a white or gray region, signifying that there is no known obstacle at the goal location:
 
-[[/images/NavGoalArrow.PNG|2D Nav Goal Arrow|width = 720px]]
+[[/images/Old_NavGoalArrow.PNG|2D Nav Goal Arrow|width = 720px]]
 
 You should see the robot compute a local path (a yellow arc), a global path (the blue or red spline), and the robot should start to autonomously drive to the goal position:
 
-[[/images/PathPlanning.PNG|Path Planning|width = 720px]]
+[[/images/Old_PathPlanning.PNG|Path Planning|width = 720px]]
 
 ## Viewing the world through TurtleBot's simulated camera
 

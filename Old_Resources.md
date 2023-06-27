@@ -1,3 +1,5 @@
+_Originally Published: Jan 11, 2021_
+
 # Resources
 If you know of any good learning resources (video, PDF, webpage, etc.) for the software team, please edit this page and place its link along with a short description of the resource below a categorical header. Notice: **categories** (headers) are alphabetized and the individual resources in each category are alphabetized by _topic_. Ctrl-F is your friend!
 

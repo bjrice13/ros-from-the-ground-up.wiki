@@ -1,3 +1,5 @@
+_Originally Published: Oct 15, 2021_
+
 After a tremendous amount of testing and research, I finally found a way to compile a ROS Melodic catkin workspace with Python 3 support. Here are the steps (thanks to https://dhanoopbhaskar.com/blog/2020-05-07-working-with-python-3-in-ros-kinetic-or-melodic/ for help/inspiration!):
 
 1. If you run `catkin_make -DPYTHON_EXECUTABLE=/usr/bin/python3` in `~/catkin_ws`, you should get an error such as `CMake Error` from `No module named 'catkin_pkg'` or something similar. If it compiles successfully, congratulations, you already have your catkin workspace working with Python 3.

@@ -1,4 +1,6 @@
 # 1. Introduction to the University Rover Challenge
+_Originally Published: Aug 21, 2020_
+
 _Author: Brandon Rice_
 
 _Note: All photos on this page are © University Rover Challenge/The Mars Society, and can be found [here](http://urc.marssociety.org/home/photo-gallery)._
