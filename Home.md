@@ -16,5 +16,5 @@ wiki. Copies of those original tutorial pages can be found below, under
 
 ## Table of Contents
 0. [Purpose and Usage](https://github.com/bjrice13/ros-from-the-ground-up/wiki/0.-Purpose-and-Usage)
-1. [Old Tutorials](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old_Home)
+1. [Old Tutorials](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old-Home)
 2. [Resources](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Resources)

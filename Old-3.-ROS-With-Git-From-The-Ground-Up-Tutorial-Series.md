@@ -45,7 +45,7 @@ http://wiki.ros.org/catkin/Tutorials/create_a_workspace
 
 In this tutorial, we install Git and clone an existing Git repository to our computer. We then make a file, add it to a commit, and push the commit to the GitHub server.
 
-**Important:** if you would like to use Python 3, please follow [these steps](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old_5.-Building-ROS-Melodic-with-Python-3-Support) before you execute the ROS installation step so you don't have to uninstall ROS for Python 2 and reinstall ROS for Python 2 and 3. The ROS installation step looks something like:
+**Important:** if you would like to use Python 3, please follow [these steps](https://github.com/bjrice13/ros-from-the-ground-up/wiki/Old-5.-Building-ROS-Melodic-with-Python-3-Support) before you execute the ROS installation step so you don't have to uninstall ROS for Python 2 and reinstall ROS for Python 2 and 3. The ROS installation step looks something like:
 ```bash
 sudo apt install ros-melodic-desktop-full
 ```
